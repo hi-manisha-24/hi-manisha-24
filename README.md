@@ -8,8 +8,7 @@ Associate Product Manager at **Leveraged Growth**, an EdTech startup with a B2C 
 
 ## What I've done
 
-- Led our website revamp at Leveraged Growth from discovery to launch in under a month
-- Built and tested 2 MVPs after talking with 10+ learners
+- At Leveraged Growth: product discovery, user research, PRDs and MVPs with our engineering and design team
 - At Cognizant: built evaluation checks that improved GenAI output reliability by about 20%, and cut repeat model errors by around 15%
 
 ## Projects on this profile
