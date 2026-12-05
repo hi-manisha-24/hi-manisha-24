@@ -20,6 +20,6 @@ Associate Product Manager at **Leveraged Growth**, an EdTech startup with a B2C 
 | [candlelit](https://github.com/hi-manisha-24/candlelit) | Candlelit AI: a small market-sentiment tool I built to learn by shipping |
 | [AARRR-Funnel-Identtification](https://github.com/hi-manisha-24/AARRR-Funnel-Identtification) | Self-initiated case study: new-user activation on Twitter/X using the AARRR funnel |
 
-Case studies are self-initiated and not affiliated with the companies named.
+Case studies are from my Airtribe apprenticeship and are not affiliated with the companies named.
 
 **Skills:** product discovery · user research · PRDs and user stories · MVPs and prototyping (Figma, Lovable) · RICE · AARRR · GenAI evaluation · EdTech and SaaS
